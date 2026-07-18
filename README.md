@@ -43,7 +43,7 @@ The team was engaged as an extension of an earlier efficiency analysis of the U.
 
 **Regional disparities**: the South had significantly worse outcomes than every other region on all three metrics (lowest life expectancy, most poor physical health days, most poor mental health days). Hawaii ranked best or near-best on all three. High-need counties were heavily concentrated in the Deep South (MS, AL, LA, AR, GA, SC) and Central Appalachia (WV, KY, TN), with Oklahoma also in the top 10.
 
-**Telehealth opportunity segmentation** *(my contribution — Section 1, Question 5)*: counties were segmented into tiers separately for physical and mental telehealth need, based on illness burden, provider shortages, and insurance access. Tier 1 counties (highest illness burden + severe provider shortages) represent the strongest expansion opportunity; Tier 2 counties reflect either underinsurance-driven or provider-shortage-driven strain; Tier 3 counties have the lowest urgency, where telehealth would supplement rather than fill a gap.
+**Telehealth opportunity segmentation** *(my contribution)*: counties were segmented into tiers separately for physical and mental telehealth need, based on illness burden, provider shortages, and insurance access. Tier 1 counties (highest illness burden + severe provider shortages) represent the strongest expansion opportunity; Tier 2 counties reflect either underinsurance-driven or provider-shortage-driven strain; Tier 3 counties have the lowest urgency, where telehealth would supplement rather than fill a gap.
 
 ## Impact
 
@@ -51,7 +51,7 @@ The findings gave GBH a data-backed case for prioritizing telehealth expansion i
 
 ## My Role
 
-I led **Section 1, Question 5**: identifying the telehealth opportunities created by the team's health-outcome findings. This included building the physical and mental telehealth need segmentation (tiering counties by illness burden, provider shortages, and insurance access), contributing to the broader analytical modeling and predictor screening work, and building the Tableau visualizations used to present geographic patterns to GBH's executives.
+I led the telehealth opportunity analysis: identifying the telehealth opportunities created by the team's health-outcome findings. This included building the physical and mental telehealth need segmentation (tiering counties by illness burden, provider shortages, and insurance access), contributing to the broader analytical modeling and predictor screening work, and building the Tableau visualizations used to present geographic patterns to GBH's executives.
 
 ## Tools
 
@@ -63,14 +63,13 @@ I led **Section 1, Question 5**: identifying the telehealth opportunities create
 
 | Path | Purpose |
 |---|---|
-| `report/project-brief.pdf` | Original project brief and question set from GBH |
-| `report/presentation.pdf` | Final executive presentation delivered to GBH |
+| `presentation.pdf` | Final executive presentation delivered to GBH |
 | `analysis/group-project-with-imputations.jmp` | Shared team JMP file: cleaned/imputed dataset and full regression models for all three outcomes |
-| `q5-telehealth-segmentation/project-q5.jmp` | My individual analysis file for Question 5 (telehealth opportunity segmentation) |
-| `q5-telehealth-segmentation/project-q5.xlsx` | Supporting spreadsheet for Question 5 |
-| `q5-telehealth-segmentation/decision-tree-physical-telehealth-need.jrp` | JMP decision tree output, physical telehealth need tiers |
-| `q5-telehealth-segmentation/decision-tree-mental-telehealth-need.jrp` | JMP decision tree output, mental telehealth need tiers |
-| `q5-telehealth-segmentation/distribution.jrp` | JMP distribution analysis supporting the segmentation |
+| `telehealth-need-segmentation/project-analysis.jmp` | My individual JMP analysis file for the telehealth opportunity segmentation |
+| `telehealth-need-segmentation/project-analysis.xlsx` | Supporting spreadsheet for the segmentation analysis |
+| `telehealth-need-segmentation/decision-tree-physical-telehealth-need.jrp` | JMP decision tree output, physical telehealth need tiers |
+| `telehealth-need-segmentation/decision-tree-mental-telehealth-need.jrp` | JMP decision tree output, mental telehealth need tiers |
+| `telehealth-need-segmentation/distribution.jrp` | JMP distribution analysis supporting the segmentation |
 
 ## Data Description
 

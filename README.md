@@ -64,11 +64,11 @@ I led the telehealth opportunity analysis: identifying the telehealth opportunit
 | Path | Purpose |
 |---|---|
 | `presentation.pdf` | Final executive presentation delivered to GBH |
-| `analysis/group-project-with-imputations.jmp` | Shared team JMP file: cleaned/imputed dataset and full regression models for all three outcomes |
-| `telehealth-need-segmentation/project-analysis.jmp` | My individual JMP analysis file for the telehealth opportunity segmentation |
-| `telehealth-need-segmentation/project-analysis.xlsx` | Supporting spreadsheet for the segmentation analysis |
-| `telehealth-need-segmentation/decision-tree-physical-telehealth-need.jrp` | JMP decision tree output, physical telehealth need tiers |
-| `telehealth-need-segmentation/decision-tree-mental-telehealth-need.jrp` | JMP decision tree output, mental telehealth need tiers |
+| `analysis/project_with_imputations.jmp` | Shared team JMP file: cleaned/imputed dataset and full regression models for all three outcomes |
+| `telehealth-need-segmentation/project_analysis.jmp` | My individual JMP analysis file for the telehealth opportunity segmentation |
+| `telehealth-need-segmentation/project_analysis.xlsx` | Supporting spreadsheet for the segmentation analysis |
+| `telehealth-need-segmentation/decision_tree_physical_telehealth_need.jrp` | JMP decision tree output, physical telehealth need tiers |
+| `telehealth-need-segmentation/decision_tree_mental_telehealth_need.jrp` | JMP decision tree output, mental telehealth need tiers |
 | `telehealth-need-segmentation/distribution.jrp` | JMP distribution analysis supporting the segmentation |
 
 ## Data Description

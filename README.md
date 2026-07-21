@@ -80,8 +80,4 @@ I led the telehealth opportunity analysis: identifying the telehealth opportunit
 
 ## Contributors
 
-- Lexi O'Donnell
-- Peyton Forrest
-- Hasham Khan
-- Wesam Hyasat
-- Likhitha Srinivas
+Hasham Khan, Lexi O'Donnell, Likhitha Srinivas, Peyton Forrest, Wesam Hyasat
